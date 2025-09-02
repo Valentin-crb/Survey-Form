@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <h1 id="title">Survey Form</h1>
+  <p id="description">thank you for taking your time to complete this form</p>
+</body>
+
+<form id="survey-form">
+  <fieldset>
+    <label id="name-label" for="name">Name: <input id="name" name="first-name" type="text" required placeholder="Enter your name" /></label>
+    <label id="email-label" for="email">Email: <input id="email" name="email" type="email" required placeholder="Enter your email" /></label>
+    <label id="number-label" for="number">Age (optional): <input id="number" type="number" min="16" max="100" placeholder="Enter your age"/></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>What do you put first? (required)</legend>
+    <label for="milk"><input id="milk" type="radio" name="answer" value="milk"  checked /> Milk</label>
+    <label for="cereal"><input id="cereal" type="radio" name="answer" value="cereal"/> Cereal</label>
+  </fieldset>
+  
+  <fieldset>
+    <label for="explanation">Please explain your decision:
+          <textarea id="explanation" name="explanation" rows="3" cols="30" placeholder="If you want to..."></textarea>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <label for="dropdown">What is your favorite hobby?
+          <select id="dropdown" name="dropdown">
+            <option value="">(select one)</option>
+            <option value="1">sports</option>
+            <option value="2">reading</option>
+            <option value="3">gaming</option>
+            <option value="4">other</option>
+          </select>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Which operating systems have you used on your phone(s)?</legend>
+     <label for="phone-type">
+        <input  id="phone-type" type="checkbox" value="android" name="type" /> Android 
+        <input  id="phone-type" type="checkbox" value="iOS" name="type" /> iOS
+      </label>
+  </fieldset>
+  <input id="submit" type="submit" value="Submit" />
+</form>
+
+</html>
